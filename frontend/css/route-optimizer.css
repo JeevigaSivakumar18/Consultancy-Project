@@ -1,0 +1,507 @@
+/* Route Optimizer Specific Styles */
+
+/* Search Section */
+.search-section {
+    margin-bottom: 30px;
+}
+
+.search-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.search-form {
+    display: grid;
+    grid-template-columns: 1fr 2fr auto;
+    gap: 20px;
+    align-items: end;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    color: #667eea;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.form-group input[readonly] {
+    background: #f8f9fa;
+    cursor: not-allowed;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Optimized Route Banner */
+.optimized-banner {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 25px rgba(40, 167, 69, 0.3);
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 30px;
+    animation: slideIn 0.5s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.banner-icon {
+    font-size: 60px;
+    background: rgba(255, 255, 255, 0.2);
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-content {
+    flex: 1;
+}
+
+.banner-content h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.banner-content p {
+    font-size: 18px;
+    margin-bottom: 15px;
+    opacity: 0.95;
+}
+
+.banner-stats {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.banner-stats span {
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+.optimization-score {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.score-bar {
+    flex: 1;
+    height: 12px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.score-progress {
+    height: 100%;
+    background: white;
+    border-radius: 10px;
+    transition: width 0.5s ease;
+}
+
+/* Routes Grid */
+.routes-container {
+    margin-bottom: 30px;
+}
+
+.routes-container h3 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.routes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+.route-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.route-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.route-card.best-route {
+    border: 3px solid #28a745;
+}
+
+.route-card.best-route::before {
+    content: "⭐ BEST";
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #28a745;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.route-header {
+    margin-bottom: 15px;
+}
+
+.route-name {
+    color: #667eea;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.route-score {
+    display: inline-block;
+    background: #667eea;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.route-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.detail-item .icon {
+    font-size: 18px;
+}
+
+.detail-item .value {
+    font-weight: 600;
+    color: #333;
+}
+
+.route-waypoints {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.route-waypoints h4 {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.waypoints-list {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.waypoint {
+    background: #f8f9fa;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    color: #555;
+}
+
+.route-condition {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #666;
+}
+
+.condition-excellent {
+    color: #28a745;
+    font-weight: 600;
+}
+
+.condition-good {
+    color: #17a2b8;
+    font-weight: 600;
+}
+
+.condition-average {
+    color: #ffc107;
+    font-weight: 600;
+}
+
+/* Comparison Section */
+.comparison-section {
+    margin-bottom: 30px;
+}
+
+.comparison-section h3 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.comparison-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 20px;
+}
+
+.comparison-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.comparison-card h4 {
+    color: #667eea;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* Map Section */
+.map-section {
+    margin-bottom: 30px;
+}
+
+.map-section h3 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.map-container {
+    width: 100%;
+    height: 500px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.map-note {
+    color: white;
+    font-size: 13px;
+    margin-top: 10px;
+    opacity: 0.8;
+    text-align: center;
+}
+
+/* Impact Comparison */
+.route-impact {
+    margin-bottom: 30px;
+}
+
+.route-impact h3 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.impact-comparison {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.impact-row {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.impact-row:last-child {
+    border-bottom: none;
+}
+
+.impact-route-name {
+    flex: 1;
+    font-weight: 600;
+    color: #333;
+}
+
+.impact-bar-container {
+    flex: 2;
+    height: 30px;
+    background: #f8f9fa;
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 0 15px;
+}
+
+.impact-bar {
+    height: 100%;
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 10px;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    transition: width 0.5s ease;
+}
+
+.impact-value {
+    min-width: 80px;
+    text-align: right;
+    font-weight: 600;
+    color: #666;
+}
+
+/* Recommendations */
+.recommendations-section {
+    margin-bottom: 30px;
+}
+
+.recommendations-section h3 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.recommendations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.recommendation-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid #667eea;
+}
+
+.recommendation-card h4 {
+    color: #667eea;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.recommendation-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* No Results */
+.no-results {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.no-results-icon {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+.no-results h3 {
+    color: #667eea;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.no-results p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .search-form {
+        grid-template-columns: 1fr;
+    }
+    
+    .routes-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .comparison-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .banner-stats {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .optimized-banner {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .map-container {
+        height: 350px;
+    }
+}

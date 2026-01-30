@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Route Optimizer - Lorry Analytics</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/route-optimizer.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1>🚛 TransFleet Analytics</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Current Month</a></li>
+                <li><a href="annual-report.html">Annual Report</a></li>
+                <li><a href="route-optimizer.html" class="active">Route Optimizer</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <h2>🗺️ Route Optimizer</h2>
+            <p class="subtitle">Find the most efficient routes for your deliveries</p>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <div class="search-card">
+                <div class="search-form">
+                    <div class="form-group">
+                        <label for="origin">Origin</label>
+                        <input type="text" id="origin" value="Chennai" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="destination">Destination</label>
+                        <select id="destination">
+                            <option value="">Select destination...</option>
+                            <option value="Bangalore">Bangalore</option>
+                            <option value="Mumbai">Mumbai</option>
+                            <option value="Delhi">Delhi</option>
+                            <option value="Kolkata">Kolkata</option>
+                            <option value="Hyderabad">Hyderabad</option>
+                            <option value="Pune">Pune</option>
+                        </select>
+                    </div>
+                    <button id="findRoutesBtn" class="btn-primary">Find Routes</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section id="resultsSection" class="results-section" style="display: none;">
+            <!-- Optimized Route Banner -->
+            <div id="optimizedBanner" class="optimized-banner">
+                <div class="banner-icon">⭐</div>
+                <div class="banner-content">
+                    <h3>Most Optimized Route</h3>
+                    <p id="optimizedRouteName">Loading...</p>
+                    <div class="banner-stats">
+                        <span>📏 <strong id="optDistance">0</strong> km</span>
+                        <span>⛽ <strong id="optFuel">0</strong> L</span>
+                        <span>🌱 <strong id="optCarbon">0</strong> kg CO₂</span>
+                        <span>⏱️ <strong id="optTime">0</strong> hrs</span>
+                        <span>💰 Toll: ₹<strong id="optToll">0</strong></span>
+                    </div>
+                    <div class="optimization-score">
+                        <span>Optimization Score: </span>
+                        <div class="score-bar">
+                            <div id="scoreProgress" class="score-progress"></div>
+                        </div>
+                        <span id="scoreValue">0%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- All Routes Comparison -->
+            <div class="routes-container">
+                <h3>All Available Routes</h3>
+                <div id="routesGrid" class="routes-grid">
+                    <!-- Routes populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Detailed Comparison -->
+            <div class="comparison-section">
+                <h3>📊 Detailed Comparison</h3>
+                <div class="comparison-cards">
+                    <div class="comparison-card">
+                        <h4>Distance Analysis</h4>
+                        <canvas id="distanceChart"></canvas>
+                    </div>
+                    <div class="comparison-card">
+                        <h4>Fuel & Carbon Comparison</h4>
+                        <canvas id="fuelCarbonChart"></canvas>
+                    </div>
+                    <div class="comparison-card">
+                        <h4>Cost Analysis</h4>
+                        <canvas id="costChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Visualization -->
+            <div class="map-section">
+                <h3>📍 Route Visualization</h3>
+                <div id="map" class="map-container"></div>
+                <p class="map-note">* Approximate route visualization based on waypoints</p>
+            </div>
+
+            <!-- Environmental Impact -->
+            <div class="route-impact">
+                <h3>🌱 Environmental Impact by Route</h3>
+                <div id="impactComparison" class="impact-comparison">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Recommendations -->
+            <div class="recommendations-section">
+                <h3>💡 Route Recommendations</h3>
+                <div id="recommendations" class="recommendations-grid">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- No Results Message -->
+        <div id="noResults" class="no-results" style="display: none;">
+            <div class="no-results-icon">🔍</div>
+            <h3>No Routes Found</h3>
+            <p>Please select a destination to find available routes.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 TransFleet Analytics Dashboard | Data Source: CSV Backend</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <script src="js/csv-loader.js"></script>
+    <script src="js/route-optimizer.js"></script>
+</body>
+</html>

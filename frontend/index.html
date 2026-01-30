@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - January 2026</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1>🚛 TransFleet Analytics</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Current Month</a></li>
+                <li><a href="annual-report.html">Annual Report</a></li>
+                <li><a href="route-optimizer.html">Route Optimizer</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <h2>January 2026 - Fleet Performance</h2>
+            <p class="subtitle">Real-time insights into your lorry fleet operations</p>
+            <p class="date-badge">📅 Data as of: <span id="currentDate">January 30, 2026</span></p>
+        </header>
+
+        <!-- KPI Cards -->
+        <section class="kpi-section">
+            <div class="kpi-card">
+                <div class="kpi-icon">📊</div>
+                <div class="kpi-content">
+                    <h3 id="totalTrips">...</h3>
+                    <p>Total Trips (Jan)</p>
+                    <span class="kpi-trend positive" id="tripsTrend">Loading...</span>
+                </div>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-icon">📏</div>
+                <div class="kpi-content">
+                    <h3 id="totalDistance">...</h3>
+                    <p>Distance Covered (km)</p>
+                    <span class="kpi-trend positive" id="distanceTrend">Loading...</span>
+                </div>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-icon">⛽</div>
+                <div class="kpi-content">
+                    <h3 id="totalFuel">...</h3>
+                    <p>Fuel Consumed (L)</p>
+                    <span class="kpi-trend" id="fuelTrend">Loading...</span>
+                </div>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-icon">💰</div>
+                <div class="kpi-content">
+                    <h3 id="fuelSaved">...</h3>
+                    <p>Fuel Saved (L)</p>
+                    <span class="kpi-trend positive">Through Optimization</span>
+                </div>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-icon">🌱</div>
+                <div class="kpi-content">
+                    <h3 id="carbonEmission">...</h3>
+                    <p>Carbon Emission (kg CO₂)</p>
+                    <span class="kpi-trend" id="carbonTrend">Loading...</span>
+                </div>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-icon">⚡</div>
+                <div class="kpi-content">
+                    <h3 id="avgEfficiency">...</h3>
+                    <p>Avg. Efficiency (km/L)</p>
+                    <span class="kpi-trend positive" id="efficiencyTrend">Loading...</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Charts Section -->
+        <section class="charts-section">
+            <div class="chart-container-large">
+                <h3>📈 Daily Trips & Fuel Trend (January 2026)</h3>
+                <canvas id="dailyChart"></canvas>
+            </div>
+
+            
+        </section>
+
+       
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 TransFleet Analytics Dashboard | Data Source: CSV Backend</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/csv-loader.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

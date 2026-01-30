@@ -1,0 +1,59 @@
+trip_id,date,driver_id,driver_name,vehicle_id,origin,destination,route_name,distance_km,duration_hours,fuel_consumed_liters,fuel_efficiency_kmpl,carbon_emission_kg,toll_cost_inr,load_weight_tons,delivery_status,optimization_used
+T2601001,2026-01-02,D001,Rajesh Kumar,TN01AB1234,Chennai,Bangalore,Chennai-Vellore-Bangalore NH48,346,6.5,84.2,4.11,224,450,22,delivered,yes
+T2601002,2026-01-02,D005,Prakash Sharma,TN05IJ7890,Chennai,Hyderabad,Chennai-Nellore-Hyderabad NH16,628,10.2,151.8,4.14,404,820,24,delivered,yes
+T2601003,2026-01-03,D009,Sanjay Patel,TN03EF9012,Chennai,Bangalore,Chennai-Kanchipuram-Bangalore SH,358,7.5,86.5,4.14,230,380,18,delivered,yes
+T2601004,2026-01-03,D013,Ashok Mehta,TN10ST8901,Chennai,Pune,Chennai-Bangalore-Pune NH48,1142,19.5,272.4,4.19,725,1580,25,delivered,yes
+T2601005,2026-01-04,D003,Venkatesh Reddy,TN09QR4567,Chennai,Hyderabad,Chennai-Tirupati-Hyderabad,648,11.8,156.2,4.15,416,780,21,delivered,no
+T2601006,2026-01-04,D019,Karthik Menon,TN07MN6789,Chennai,Bangalore,Chennai-Vellore-Bangalore NH48,346,6.8,82.5,4.19,219,450,16,delivered,yes
+T2601007,2026-01-05,D015,Naresh Reddy,TN12WX6789,Chennai,Kolkata,Chennai-Vijayawada-Kolkata NH16,1676,28.5,404.8,4.14,1078,2180,23,delivered,yes
+T2601008,2026-01-05,D001,Rajesh Kumar,TN01AB1234,Chennai,Bangalore,Chennai-Poonamallee-Bangalore Via Bypass,352,7.2,84.8,4.15,226,480,22,delivered,yes
+T2601009,2026-01-06,D007,Anil Verma,TN02CD5678,Chennai,Hyderabad,Chennai-Nellore-Hyderabad NH16,628,10.5,153.2,4.10,408,820,20,delivered,yes
+T2601010,2026-01-06,D012,Mohan Lal,TN14AB4567,Chennai,Bangalore,Chennai-Tindivanam-Bangalore,365,8.2,90.8,4.02,242,420,20,delivered,no
+T2601011,2026-01-07,D005,Prakash Sharma,TN05IJ7890,Chennai,Mumbai,Chennai-Pune-Mumbai NH48,1336,22.5,321.2,4.16,855,1850,24,delivered,yes
+T2601012,2026-01-07,D017,Ganesh Iyer,TN13YZ0123,Chennai,Hyderabad,Chennai-Vijayawada-Hyderabad,642,11.2,154.5,4.15,411,850,22,delivered,yes
+T2601013,2026-01-08,D009,Sanjay Patel,TN03EF9012,Chennai,Bangalore,Chennai-Vellore-Bangalore NH48,346,6.6,83.5,4.14,222,450,18,delivered,yes
+T2601014,2026-01-08,D003,Venkatesh Reddy,TN09QR4567,Chennai,Pune,Chennai-Belgaum-Pune,1155,20.0,278.5,4.15,742,1520,21,delivered,yes
+T2601015,2026-01-09,D013,Ashok Mehta,TN10ST8901,Chennai,Delhi,Chennai-Hyderabad-Delhi NH44,2185,36.5,528.2,4.14,1406,2850,25,delivered,yes
+T2601016,2026-01-09,D019,Karthik Menon,TN07MN6789,Chennai,Bangalore,Chennai-Vellore-Bangalore NH48,346,6.9,82.8,4.18,220,450,16,delivered,yes
+T2601017,2026-01-10,D001,Rajesh Kumar,TN01AB1234,Chennai,Hyderabad,Chennai-Nellore-Hyderabad NH16,628,10.3,150.5,4.17,401,820,22,delivered,yes
+T2601018,2026-01-10,D015,Naresh Reddy,TN12WX6789,Chennai,Bangalore,Chennai-Kanchipuram-Bangalore SH,358,7.6,86.8,4.12,231,380,23,delivered,yes
+T2601019,2026-01-11,D007,Anil Verma,TN02CD5678,Chennai,Kolkata,Chennai-Visakhapatnam-Kolkata Express,1688,29.0,407.5,4.14,1085,2250,20,delivered,yes
+T2601020,2026-01-11,D005,Prakash Sharma,TN05IJ7890,Chennai,Bangalore,Chennai-Vellore-Bangalore NH48,346,6.4,82.2,4.21,219,450,24,delivered,yes
+T2601021,2026-01-12,D012,Mohan Lal,TN14AB4567,Chennai,Hyderabad,Chennai-Chittoor-Hyderabad NH,665,12.0,161.5,4.12,430,750,20,delivered,no
+T2601022,2026-01-12,D009,Sanjay Patel,TN03EF9012,Chennai,Pune,Chennai-Bangalore-Pune NH48,1142,19.8,273.8,4.17,729,1580,18,delivered,yes
+T2601023,2026-01-13,D017,Ganesh Iyer,TN13YZ0123,Chennai,Bangalore,Chennai-Vellore-Bangalore NH48,346,6.7,83.8,4.13,223,450,22,delivered,yes
+T2601024,2026-01-13,D003,Venkatesh Reddy,TN09QR4567,Chennai,Mumbai,Chennai-Hyderabad-Mumbai,1412,24.8,345.2,4.09,919,1680,21,delivered,no
+T2601025,2026-01-14,D013,Ashok Mehta,TN10ST8901,Chennai,Hyderabad,Chennai-Nellore-Hyderabad NH16,628,10.1,149.8,4.19,399,820,25,delivered,yes
+T2601026,2026-01-14,D019,Karthik Menon,TN07MN6789,Chennai,Bangalore,Chennai-Poonamallee-Bangalore Via Bypass,352,7.0,83.5,4.22,222,480,16,delivered,yes
+T2601027,2026-01-15,D001,Rajesh Kumar,TN01AB1234,Chennai,Kolkata,Chennai-Vijayawada-Kolkata NH16,1676,28.2,403.5,4.15,1074,2180,22,delivered,yes
+T2601028,2026-01-15,D015,Naresh Reddy,TN12WX6789,Chennai,Bangalore,Chennai-Vellore-Bangalore NH48,346,6.5,84.0,4.12,224,450,23,delivered,yes
+T2601029,2026-01-16,D007,Anil Verma,TN02CD5678,Chennai,Hyderabad,Chennai-Vijayawada-Hyderabad,642,11.5,156.2,4.11,416,850,20,delivered,yes
+T2601030,2026-01-16,D005,Prakash Sharma,TN05IJ7890,Chennai,Pune,Chennai-Bangalore-Pune NH48,1142,19.2,270.5,4.22,720,1580,24,delivered,yes
+T2601031,2026-01-17,D012,Mohan Lal,TN14AB4567,Chennai,Bangalore,Chennai-Tindivanam-Bangalore,365,8.0,89.5,4.08,238,420,20,delivered,no
+T2601032,2026-01-17,D009,Sanjay Patel,TN03EF9012,Chennai,Delhi,Chennai-Nagpur-Delhi Central,2165,36.0,524.8,4.12,1397,2920,18,delivered,yes
+T2601033,2026-01-18,D017,Ganesh Iyer,TN13YZ0123,Chennai,Bangalore,Chennai-Vellore-Bangalore NH48,346,6.8,83.2,4.16,221,450,22,delivered,yes
+T2601034,2026-01-18,D003,Venkatesh Reddy,TN09QR4567,Chennai,Hyderabad,Chennai-Nellore-Hyderabad NH16,628,10.4,152.5,4.12,406,820,21,delivered,yes
+T2601035,2026-01-19,D013,Ashok Mehta,TN10ST8901,Chennai,Mumbai,Chennai-Pune-Mumbai NH48,1336,22.0,318.5,4.19,848,1850,25,delivered,yes
+T2601036,2026-01-19,D019,Karthik Menon,TN07MN6789,Chennai,Bangalore,Chennai-Kanchipuram-Bangalore SH,358,7.4,85.2,4.20,227,380,16,delivered,yes
+T2601037,2026-01-20,D001,Rajesh Kumar,TN01AB1234,Chennai,Hyderabad,Chennai-Tirupati-Hyderabad,648,11.5,155.8,4.16,415,780,22,delivered,yes
+T2601038,2026-01-20,D015,Naresh Reddy,TN12WX6789,Chennai,Bangalore,Chennai-Vellore-Bangalore NH48,346,6.6,83.8,4.13,223,450,23,delivered,yes
+T2601039,2026-01-21,D007,Anil Verma,TN02CD5678,Chennai,Kolkata,Chennai-Vijayawada-Kolkata NH16,1676,28.8,406.2,4.13,1082,2180,20,delivered,yes
+T2601040,2026-01-21,D005,Prakash Sharma,TN05IJ7890,Chennai,Bangalore,Chennai-Poonamallee-Bangalore Via Bypass,352,6.9,82.8,4.25,220,480,24,delivered,yes
+T2601041,2026-01-22,D012,Mohan Lal,TN14AB4567,Chennai,Pune,Chennai-Belgaum-Pune,1155,20.5,282.5,4.09,752,1520,20,delivered,no
+T2601042,2026-01-22,D009,Sanjay Patel,TN03EF9012,Chennai,Bangalore,Chennai-Vellore-Bangalore NH48,346,6.5,83.5,4.14,222,450,18,delivered,yes
+T2601043,2026-01-23,D017,Ganesh Iyer,TN13YZ0123,Chennai,Hyderabad,Chennai-Nellore-Hyderabad NH16,628,10.2,151.2,4.15,403,820,22,delivered,yes
+T2601044,2026-01-23,D003,Venkatesh Reddy,TN09QR4567,Chennai,Delhi,Chennai-Hyderabad-Delhi NH44,2185,37.0,532.5,4.10,1418,2850,21,delivered,yes
+T2601045,2026-01-24,D013,Ashok Mehta,TN10ST8901,Chennai,Bangalore,Chennai-Vellore-Bangalore NH48,346,6.4,82.5,4.19,219,450,25,delivered,yes
+T2601046,2026-01-24,D019,Karthik Menon,TN07MN6789,Chennai,Hyderabad,Chennai-Vijayawada-Hyderabad,642,11.0,153.8,4.17,410,850,16,delivered,yes
+T2601047,2026-01-25,D001,Rajesh Kumar,TN01AB1234,Chennai,Mumbai,Chennai-Belgaum-Mumbai,1388,23.8,336.5,4.12,896,1720,22,delivered,yes
+T2601048,2026-01-25,D015,Naresh Reddy,TN12WX6789,Chennai,Bangalore,Chennai-Kanchipuram-Bangalore SH,358,7.3,85.8,4.17,228,380,23,delivered,yes
+T2601049,2026-01-26,D007,Anil Verma,TN02CD5678,Chennai,Hyderabad,Chennai-Nellore-Hyderabad NH16,628,10.6,154.5,4.06,411,820,20,delivered,yes
+T2601050,2026-01-26,D005,Prakash Sharma,TN05IJ7890,Chennai,Kolkata,Chennai-Visakhapatnam-Kolkata Express,1688,28.5,405.2,4.17,1079,2250,24,delivered,yes
+T2601051,2026-01-27,D012,Mohan Lal,TN14AB4567,Chennai,Bangalore,Chennai-Villupuram-Bangalore Old NH,372,8.5,93.2,3.99,248,350,20,delivered,no
+T2601052,2026-01-27,D009,Sanjay Patel,TN03EF9012,Chennai,Pune,Chennai-Bangalore-Pune NH48,1142,19.5,272.8,4.19,726,1580,18,delivered,yes
+T2601053,2026-01-28,D017,Ganesh Iyer,TN13YZ0123,Chennai,Bangalore,Chennai-Vellore-Bangalore NH48,346,6.7,83.5,4.14,222,450,22,delivered,yes
+T2601054,2026-01-28,D003,Venkatesh Reddy,TN09QR4567,Chennai,Hyderabad,Chennai-Nellore-Hyderabad NH16,628,10.3,151.8,4.14,404,820,21,delivered,yes
+T2601055,2026-01-29,D013,Ashok Mehta,TN10ST8901,Chennai,Delhi,Chennai-Indore-Delhi,2210,37.5,536.2,4.12,1428,2750,25,delivered,yes
+T2601056,2026-01-29,D019,Karthik Menon,TN07MN6789,Chennai,Bangalore,Chennai-Poonamallee-Bangalore Via Bypass,352,6.8,82.2,4.28,219,480,16,delivered,yes
+T2601057,2026-01-30,D001,Rajesh Kumar,TN01AB1234,Chennai,Hyderabad,Chennai-Vijayawada-Hyderabad,642,11.2,154.8,4.15,412,850,22,delivered,yes
+T2601058,2026-01-30,D015,Naresh Reddy,TN12WX6789,Chennai,Bangalore,Chennai-Vellore-Bangalore NH48,346,6.5,83.8,4.13,223,450,23,in_transit,yes

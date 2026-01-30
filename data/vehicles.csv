@@ -1,0 +1,16 @@
+vehicle_id,model,manufacturer,capacity_tons,purchase_date,last_maintenance,next_maintenance,monthly_trips_jan,total_distance_jan_km,fuel_efficiency_jan_kmpl,status
+TN01AB1234,Tata Prima 4440.S,Tata Motors,25,2020-06-15,2026-01-10,2026-02-10,7,5272,4.15,active
+TN02CD5678,Ashok Leyland 2820,Ashok Leyland,20,2019-08-20,2026-01-15,2026-02-15,6,5908,4.10,active
+TN03EF9012,Eicher Pro 6025,Eicher Motors,18,2021-03-12,2026-01-18,2026-02-18,7,5512,4.17,active
+TN04GH3456,Tata Signa 4825.TK,Tata Motors,22,2020-11-05,2025-12-20,2026-01-20,0,0,0.00,maintenance
+TN05IJ7890,Mahindra Blazo X 35,Mahindra,24,2019-05-18,2026-01-08,2026-02-08,8,7138,4.20,active
+TN06KL2345,BharatBenz 2823R,Daimler India,20,2020-09-22,2025-12-15,2026-01-15,0,0,0.00,maintenance
+TN07MN6789,Tata Ultra T.9,Tata Motors,16,2021-07-10,2026-01-20,2026-02-20,7,2466,4.21,active
+TN08OP0123,Ashok Leyland 3520,Ashok Leyland,19,2018-12-08,2025-12-05,2026-01-05,0,0,0.00,maintenance
+TN09QR4567,Eicher Pro 6031,Eicher Motors,21,2020-02-25,2026-01-12,2026-02-12,6,7916,4.12,active
+TN10ST8901,Tata Prima 4938.S,Tata Motors,25,2019-10-14,2026-01-16,2026-02-16,6,6565,4.18,active
+TN11UV2345,Mahindra Furio 12,Mahindra,17,2021-04-30,2025-12-28,2026-01-28,0,0,0.00,maintenance
+TN12WX6789,BharatBenz 3723R,Daimler India,23,2020-01-19,2026-01-14,2026-02-14,6,2130,4.15,active
+TN13YZ0123,Tata Signa 5530.S,Tata Motors,22,2019-11-27,2026-01-22,2026-02-22,5,2336,4.15,active
+TN14AB4567,Ashok Leyland 2823,Ashok Leyland,20,2020-07-08,2026-01-19,2026-02-19,5,2939,4.07,active
+TN15CD8901,Eicher Pro 8031,Eicher Motors,18,2021-09-16,2025-12-22,2026-01-22,0,0,0.00,maintenance

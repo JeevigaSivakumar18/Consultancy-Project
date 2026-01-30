@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annual Report - 2025</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1>🚛 TransFleet Analytics</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Current Month</a></li>
+                <li><a href="annual-report.html" class="active">Annual Report</a></li>
+                <li><a href="route-optimizer.html">Route Optimizer</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <h2>📊 Annual Report 2025</h2>
+            <p class="subtitle">Comprehensive year-end fleet performance analysis</p>
+            <p class="date-badge">📅 Reporting Period: January 2025 - December 2025</p>
+        </header>
+
+        <!-- Annual KPI Cards -->
+        <section class="kpi-section">
+            <div class="kpi-card">
+                <div class="kpi-icon">📊</div>
+                <div class="kpi-content">
+                    <h3>1,247</h3>
+                    <p>Total Trips (2025)</p>
+                    <span class="kpi-trend positive">↑ 12% from 2024</span>
+                </div>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-icon">📏</div>
+                <div class="kpi-content">
+                    <h3>187,500</h3>
+                    <p>Total Distance (km)</p>
+                    <span class="kpi-trend positive">↑ 10% from 2024</span>
+                </div>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-icon">⛽</div>
+                <div class="kpi-content">
+                    <h3>45,680</h3>
+                    <p>Fuel Consumed (L)</p>
+                    <span class="kpi-trend negative">↓ 8% from 2024</span>
+                </div>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-icon">💰</div>
+                <div class="kpi-content">
+                    <h3>6,840</h3>
+                    <p>Fuel Saved (L)</p>
+                    <span class="kpi-trend positive">₹615,600 saved</span>
+                </div>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-icon">🌱</div>
+                <div class="kpi-content">
+                    <h3>121,456</h3>
+                    <p>Carbon Emission (kg CO₂)</p>
+                    <span class="kpi-trend positive">↓ 15% from 2024</span>
+                </div>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-icon">⚡</div>
+                <div class="kpi-content">
+                    <h3>4.10</h3>
+                    <p>Avg. Efficiency (km/L)</p>
+                    <span class="kpi-trend positive">↑ 5% from 2024</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Annual Charts Section -->
+        <section class="charts-section">
+            <div class="chart-container-large">
+                <h3>📈 Monthly Performance Trends (2025)</h3>
+                <canvas id="annualTrendsChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h3>⛽ Monthly Fuel Consumption</h3>
+                <canvas id="fuelTrendChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h3>🌱 Carbon Emission by Month</h3>
+                <canvas id="carbonTrendChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h3>💰 Monthly Savings from Optimization</h3>
+                <canvas id="savingsChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h3>📊 Quarterly Performance Comparison</h3>
+                <canvas id="quarterlyChart"></canvas>
+            </div>
+        </section>
+
+        <!-- Annual Statistics Tables -->
+        <section class="table-section">
+            <h3>📅 Monthly Summary (2025)</h3>
+            <div class="table-container">
+                <table id="monthlyTable">
+                    <thead>
+                        <tr>
+                            <th>Month</th>
+                            <th>Trips</th>
+                            <th>Distance (km)</th>
+                            <th>Fuel (L)</th>
+                            <th>Carbon (kg CO₂)</th>
+                            <th>Fuel Saved (L)</th>
+                            <th>Efficiency (km/L)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="monthlyTableBody">
+                        <!-- Will be populated by JavaScript -->
+                    </tbody>
+                    <tfoot>
+                        <tr class="total-row">
+                            <td><strong>TOTAL</strong></td>
+                            <td><strong>1,247</strong></td>
+                            <td><strong>187,500</strong></td>
+                            <td><strong>45,680</strong></td>
+                            <td><strong>121,456</strong></td>
+                            <td><strong>6,840</strong></td>
+                            <td><strong>4.10</strong></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- Top Performers -->
+        <section class="table-section">
+            <h3>🏆 Top Performing Drivers (2025)</h3>
+            <div class="table-container">
+                <table id="topDriversTable">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Driver Name</th>
+                            <th>Total Trips</th>
+                            <th>Fuel Efficiency (km/L)</th>
+                            <th>Avg. Carbon (kg CO₂/trip)</th>
+                            <th>Rating</th>
+                        </tr>
+                    </thead>
+                    <tbody id="topDriversBody">
+                        <!-- Will be populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Environmental Impact -->
+        <section class="impact-section">
+            <div class="impact-card">
+                <h3>🌍 Annual Environmental Impact (2025)</h3>
+                <div class="impact-stats">
+                    <div class="impact-item">
+                        <p class="impact-value">18,200 kg</p>
+                        <p class="impact-label">CO₂ Reduction</p>
+                    </div>
+                    <div class="impact-item">
+                        <p class="impact-value">837</p>
+                        <p class="impact-label">Trees Equivalent (yearly absorption)</p>
+                    </div>
+                    <div class="impact-item">
+                        <p class="impact-value">₹6,15,600</p>
+                        <p class="impact-label">Total Cost Savings</p>
+                    </div>
+                    <div class="impact-item">
+                        <p class="impact-value">15%</p>
+                        <p class="impact-label">Emission Reduction vs 2024</p>
+                    </div>
+                </div>
+                <p class="impact-message">🎉 Outstanding year! Your optimization strategy has significantly reduced environmental impact while improving profitability.</p>
+            </div>
+        </section>
+
+        <!-- Key Insights -->
+        <section class="insights-section">
+            <h3>💡 Key Insights & Achievements (2025)</h3>
+            <div class="insights-grid">
+                <div class="insight-card">
+                    <div class="insight-icon">📈</div>
+                    <h4>Growth & Efficiency</h4>
+                    <p>Achieved 12% increase in trips while reducing fuel consumption by 8% through route optimization and driver training programs.</p>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-icon">🌱</div>
+                    <h4>Environmental Leadership</h4>
+                    <p>Reduced carbon emissions by 15% (18,200 kg CO₂), equivalent to planting 837 trees. Industry-leading sustainability performance.</p>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-icon">💰</div>
+                    <h4>Cost Optimization</h4>
+                    <p>Saved ₹6,15,600 in fuel costs through AI-powered route optimization. 13% reduction in operational costs year-over-year.</p>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-icon">⚡</div>
+                    <h4>Fleet Performance</h4>
+                    <p>Average fleet efficiency improved to 4.10 km/L, a 5% improvement. Top performers achieved 4.4+ km/L consistently.</p>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-icon">🎯</div>
+                    <h4>Optimization Success</h4>
+                    <p>92% of trips used optimized routes. Peak efficiency months: July and October with 95%+ optimization adoption rate.</p>
+                </div>
+                <div class="insight-card">
+                    <div class="insight-icon">👨‍✈️</div>
+                    <h4>Driver Excellence</h4>
+                    <p>15 drivers maintained 4.0+ km/L efficiency. Prakash Sharma led with 4.4 km/L average and 4.9 rating across 70 trips.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 TransFleet Analytics Dashboard | Annual Report 2025</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/annual-report.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+route_id,origin,destination,route_name,distance_km,estimated_hours,avg_fuel_consumption_liters,avg_carbon_emission_kg,road_condition,toll_cost_inr,optimization_score,waypoint_1,waypoint_2,waypoint_3
+R001,Chennai,Bangalore,Chennai-Vellore-Bangalore NH48,346,6.5,84,223,excellent,450,92,Vellore,Krishnagiri,Hosur
+R002,Chennai,Bangalore,Chennai-Kanchipuram-Bangalore SH,358,7.2,88,234,good,380,85,Kanchipuram,Vellore,Hosur
+R003,Chennai,Bangalore,Chennai-Tindivanam-Bangalore,365,7.8,92,245,average,420,78,Tindivanam,Tiruvannamalai,Dharmapuri
+R004,Chennai,Bangalore,Chennai-Villupuram-Bangalore Old NH,372,8.0,95,252,average,350,75,Villupuram,Salem,Krishnagiri
+R005,Chennai,Bangalore,Chennai-Poonamallee-Bangalore Via Bypass,352,7.0,86,229,good,480,88,Poonamallee,Vellore,Hosur
+R101,Chennai,Mumbai,Chennai-Pune-Mumbai NH48,1336,22.0,326,867,excellent,1850,94,Bangalore,Pune,Mumbai
+R102,Chennai,Mumbai,Chennai-Hyderabad-Mumbai,1412,24.5,348,925,good,1680,86,Hyderabad,Solapur,Pune
+R103,Chennai,Mumbai,Chennai-Goa-Mumbai Coastal,1465,26.0,368,978,good,1520,80,Bangalore,Goa,Ratnagiri
+R104,Chennai,Mumbai,Chennai-Belgaum-Mumbai,1388,23.5,338,898,good,1720,88,Bangalore,Belgaum,Kolhapur
+R105,Chennai,Mumbai,Chennai-Nashik-Mumbai NH,1358,23.0,332,882,excellent,1790,91,Hyderabad,Nashik,Thane
+R201,Chennai,Delhi,Chennai-Hyderabad-Delhi NH44,2185,36.0,533,1418,excellent,2850,93,Hyderabad,Nagpur,Agra
+R202,Chennai,Delhi,Chennai-Bhopal-Delhi,2248,38.5,558,1483,good,2680,85,Hyderabad,Bhopal,Gwalior
+R203,Chennai,Delhi,Chennai-Indore-Delhi,2210,37.0,540,1436,good,2750,89,Hyderabad,Indore,Gwalior
+R204,Chennai,Delhi,Chennai-Jaipur-Delhi via Rajasthan,2298,39.5,572,1521,average,2580,78,Hyderabad,Udaipur,Jaipur
+R205,Chennai,Delhi,Chennai-Nagpur-Delhi Central,2165,35.5,528,1404,excellent,2920,95,Hyderabad,Nagpur,Jhansi
+R301,Chennai,Kolkata,Chennai-Vijayawada-Kolkata NH16,1676,28.0,409,1088,excellent,2180,94,Vijayawada,Visakhapatnam,Bhubaneswar
+R302,Chennai,Kolkata,Chennai-Bhubaneswar-Kolkata Coastal,1698,29.0,418,1112,good,2050,88,Visakhapatnam,Bhubaneswar,Balasore
+R303,Chennai,Kolkata,Chennai-Raipur-Kolkata,1745,30.5,435,1157,good,1920,82,Hyderabad,Raipur,Jamshedpur
+R304,Chennai,Kolkata,Chennai-Cuttack-Kolkata via Odisha,1712,29.5,425,1131,average,1980,85,Vijayawada,Cuttack,Kharagpur
+R305,Chennai,Kolkata,Chennai-Visakhapatnam-Kolkata Express,1688,28.5,412,1096,excellent,2250,92,Vijayawada,Visakhapatnam,Berhampur
+R401,Chennai,Hyderabad,Chennai-Nellore-Hyderabad NH16,628,10.5,153,407,excellent,820,95,Nellore,Ongole,Hyderabad
+R402,Chennai,Hyderabad,Chennai-Tirupati-Hyderabad,648,11.2,160,425,good,780,88,Tirupati,Kadapa,Kurnool
+R403,Chennai,Hyderabad,Chennai-Chittoor-Hyderabad NH,665,11.8,168,447,good,750,82,Chittoor,Anantapur,Kurnool
+R404,Chennai,Hyderabad,Chennai-Bangalore-Hyderabad via Karnataka,705,12.5,178,473,excellent,920,78,Bangalore,Anantapur,Hyderabad
+R405,Chennai,Hyderabad,Chennai-Vijayawada-Hyderabad,642,11.0,157,418,good,850,90,Nellore,Vijayawada,Guntur
+R501,Chennai,Pune,Chennai-Bangalore-Pune NH48,1142,19.0,278,740,excellent,1580,93,Bangalore,Belgaum,Satara
+R502,Chennai,Pune,Chennai-Hyderabad-Pune NH44,1168,20.0,288,766,good,1450,87,Hyderabad,Solapur,Pune
+R503,Chennai,Pune,Chennai-Goa-Pune Coastal,1225,21.5,305,811,good,1320,80,Bangalore,Goa,Kolhapur
+R504,Chennai,Pune,Chennai-Belgaum-Pune,1155,19.5,282,750,good,1520,89,Bangalore,Belgaum,Kolhapur
+R505,Chennai,Pune,Chennai-Solapur-Pune via Maharashtra,1178,20.2,290,771,average,1480,84,Hyderabad,Solapur,Baramati
